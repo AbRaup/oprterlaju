@@ -1,0 +1,2 @@
+# oprterlaju
+belajar
